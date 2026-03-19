@@ -1,0 +1,133 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Chatbot",
+            "request": "launch",
+            "mainClass": "Chatbot",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "gg",
+            "request": "launch",
+            "mainClass": "gg",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "AlgorithmsWithStrings",
+            "request": "launch",
+            "mainClass": "AlgorithmsWithStrings",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "GuessingGame_Enhanced",
+            "request": "launch",
+            "mainClass": "GuessingGame_Enhanced",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "boolExpressions",
+            "request": "launch",
+            "mainClass": "boolExpressions",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "codeTester",
+            "request": "launch",
+            "mainClass": "codeTester",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "GuessingGame_Basic",
+            "request": "launch",
+            "mainClass": "GuessingGame_Basic",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "emailFinder",
+            "request": "launch",
+            "mainClass": "emailFinder",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "FRQ_Pt_C_2",
+            "request": "launch",
+            "mainClass": "FRQ_Pt_C_2",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "FRQ_Pt_C",
+            "request": "launch",
+            "mainClass": "FRQ_Pt_C",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "NumberEntry",
+            "request": "launch",
+            "mainClass": "NumberEntry",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "StringIntro",
+            "request": "launch",
+            "mainClass": "StringIntro",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "VariablePractice",
+            "request": "launch",
+            "mainClass": "VariablePractice",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "calculator",
+            "request": "launch",
+            "mainClass": "calculator",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "gambling",
+            "request": "launch",
+            "mainClass": "gambling",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "helloworld",
+            "request": "launch",
+            "mainClass": "helloworld",
+            "projectName": "Unit1_2df019e6"
+        },
+        {
+            "type": "java",
+            "name": "miniProject2",
+            "request": "launch",
+            "mainClass": "miniProject2",
+            "projectName": "Unit1_2df019e6"
+        }
+    ]
+}

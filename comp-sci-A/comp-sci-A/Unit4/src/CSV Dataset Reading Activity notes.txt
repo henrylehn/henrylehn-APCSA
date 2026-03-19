@@ -1,0 +1,27 @@
+getMostPopular(year)
+	returns most popular OS during selected (year)
+
+yes
+
+getLeastPopular(year)
+	returns least popular OS during selected (year)
+
+yes
+
+getActiveOSs(year)
+	returns names of all OSs with usage greater than 0 (meaning that they were a little active)
+yes
+
+getPercent(year, type)
+	shows percent usage of OS(type) during selected (year)
+yes - needs testing
+
+getWhenMostPopular(type)
+	shows year when OS(type) is/was most popular
+
+
+
+WTF IS THIS ERROR!?!?!?!?!?
+Exception in thread "main" java.io.FileNotFoundException: desktop_os_market_share.csv (No such file or directory)
+
+THE FILE DEFINITELY EXISTS
